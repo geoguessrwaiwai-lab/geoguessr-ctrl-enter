@@ -23,9 +23,9 @@ GeoGuessr Ctrl+Enter Chat
 ```text
 GeoGuessr Ctrl+Enter Chatは、GeoGuessrの対戦中チャットで、Enterや日本語の変換確定による意図しない送信を防ぐChrome拡張機能です。
 
-チャット入力中はEnter単体で送信せず、Control+EnterまたはCommand+Enterでメッセージを送信します。日本語の変換中に押したEnterは変換確定だけに使われ、メッセージを送信しません。ShiftまたはOptionを含むEnterも送信操作として扱いません。
+チャット入力中はEnter単体で送信せず、Control+EnterまたはCommand+Enterでメッセージを送信します。日本語の変換中に押したEnterは変換確定だけに使われ、メッセージを送信しません。
 
-Movingモードでは、Street Viewの移動矢印にフォーカスを当ててEnterを長押しすると、チャットを開かず高速移動できます。Spaceを長押しして高速移動した場合は、キーを離したときにゲスが確定するのを防ぎます。移動矢印にフォーカスせずSpaceを押した場合は介入せず、GeoGuessr本来のゲス確定操作を利用できます。
+Movingモードでは、Street Viewの移動矢印にフォーカスを当ててEnterを長押しすると、チャットを開かず高速移動できます。Spaceを長押しして高速移動した場合は、キーを離したときにゲスが確定するのを防ぎます。
 
 外部通信、広告、分析ツール、Cookie、ストレージ、外部JavaScriptは使用しません。チャット本文やキーストロークは記録、保存、送信しません。キーイベント、チャット入力欄が空かどうか、現在フォーカスされている要素は、操作を判定するためページ内で一時的に処理するだけです。
 
@@ -57,9 +57,9 @@ Prevent accidental chat sends while preserving Moving fast travel and Control/Co
 ```text
 GeoGuessr Ctrl+Enter Chat is a Chrome extension that prevents accidental messages caused by Enter or Japanese text conversion in GeoGuessr match chat.
 
-While typing in chat, Enter alone does not send a message. Use Control+Enter or Command+Enter to send. Enter pressed during Japanese text conversion only confirms the conversion and does not send the message. Enter combined with Shift or Option is not treated as a send shortcut.
+While typing in chat, Enter alone does not send a message. Use Control+Enter or Command+Enter to send. Enter pressed during Japanese text conversion only confirms the conversion and does not send the message.
 
-In Moving mode, focus a Street View movement arrow and hold Enter to fast travel without opening chat. When fast traveling with Space, releasing the key does not submit your guess. Space retains GeoGuessr's normal guess submission behavior when a movement arrow was not focused as the key press began.
+In Moving mode, focus a Street View movement arrow and hold Enter to fast travel without opening chat. When fast traveling with Space, releasing the key does not submit your guess.
 
 The extension does not use external network requests, advertising, analytics tools, cookies, storage, or remote JavaScript. It does not log, store, or transmit chat messages or keystrokes. Key events, whether the chat field is empty, and the currently focused element are processed temporarily within the page only to determine the intended action.
 
